@@ -15,4 +15,9 @@
 - 회원가입 
    - /users/signup
    - POST
-       - loginId=<로그인아이디>&password=<패스워드>&phoneNumber=<전화번호>
+       - loginId=<로그인아이디>
+       - password=<패스워드>
+       - phoneNumber=<전화번호>
+       - deviceToken=<푸시토큰>
+       - locale=<언어코드> ex) ko_KR
+       - os=<해당 os> ex) android-1 ios-0
