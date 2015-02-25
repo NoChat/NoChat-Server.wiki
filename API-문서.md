@@ -14,7 +14,7 @@
 - 회원가입 
    - /users/signup
    - POST
-   - - loginId=<로그인아이디>
+   - loginId=<로그인아이디>
    - password=<패스워드>
    - deviceToken=<푸시토큰>
    - locale=<언어코드> 
