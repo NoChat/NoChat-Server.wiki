@@ -35,5 +35,5 @@ curl -X POST http://127.0.0.1:9000/users/signup -d "loginId=rangken&password=abc
 curl -X POST http://127.0.0.1:9000/users/phone/token -d "phoneNumber=01087389278" -H "apiToken:d31ar7n0u9v234tahhlrchjuh2"
 curl -X POST http://127.0.0.1:9000/users/phone/auth -d "phoneNumber=01087389278&phoneNumberToken=3425" -H "apiToken:d31ar7n0u9v234tahhlrchjuh2"
 curl -X POST http://127.0.0.1:9000/users/signin -d "loginId=rangken5&password=abcd"
-curl -X POST http://127.0.0.1:9000/chats/new -H "apiToken:d31ar7n0u9v234tahhlrchjuh2"
+curl -X POST http://127.0.0.1:9000/chats/new -H "apiToken:v5r1dsss1pj2qflrv8mj28mmqr" -d "userId=2&chatTypeId=1"
 ```
