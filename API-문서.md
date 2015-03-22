@@ -41,6 +41,13 @@
 	- loginId=<로그인아이디>
     - password=<패스워드>
 
+- 친구 목록 가져오기
+	- /users/friend
+	- POST
+	- apiToken 헤더 필요
+	- phoneNumbers=<전화번호1>,<전화번호2>,<전화번호3>
+		- ex) phoneNumbers=01087389278,01087777777,01088884444,....
+	
 ### 채팅
 - 보낼수 있는 채팅 리스트 가져오기(그냥 앱안에 로직으로 해도됨)
 	- /chats/type/all
@@ -73,5 +80,6 @@ curl -X POST http://todaytrend.cafe24.com:9000/users/phone/auth -d "phoneNumber=
 curl -X POST http://todaytrend.cafe24.com:9000/users/signin -d "loginId=rangken5&password=abcd"
 curl -X POST http://todaytrend.cafe24.com:9000/chats/new -H "apiToken:v5r1dsss1pj2qflrv8mj28mmqr" -d "userId=2&chatTypeId=1"
 curl -X POST http://todaytrend.cafe24.com:9000/chats/14/ok -H "apiToken:v5r1dsss1pj2qflrv8mj28mmqr"
+curl -X POST http://todaytrend.cafe24.com:9000/users/friend -d "phoneNumbers=01087389278,01087389277"
 curl http://todaytrend.cafe24.com:9000/chats/type/all
 ```
