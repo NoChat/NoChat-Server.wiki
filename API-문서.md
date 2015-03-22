@@ -80,6 +80,6 @@ curl -X POST http://todaytrend.cafe24.com:9000/users/phone/auth -d "phoneNumber=
 curl -X POST http://todaytrend.cafe24.com:9000/users/signin -d "loginId=rangken5&password=abcd"
 curl -X POST http://todaytrend.cafe24.com:9000/chats/new -H "apiToken:v5r1dsss1pj2qflrv8mj28mmqr" -d "userId=2&chatTypeId=1"
 curl -X POST http://todaytrend.cafe24.com:9000/chats/14/ok -H "apiToken:v5r1dsss1pj2qflrv8mj28mmqr"
-curl -X POST http://todaytrend.cafe24.com:9000/users/friend -d "phoneNumbers=01087389278,01087389277"
+curl -X POST http://todaytrend.cafe24.com:9000/users/friend -d "phoneNumbers=01087389278,01087389277" -H "apiToken:2oss78o40nlp0abgj897saf2j7"
 curl http://todaytrend.cafe24.com:9000/chats/type/all
 ```
