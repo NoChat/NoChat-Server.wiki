@@ -62,8 +62,8 @@
      
 ### 순례 예약
 - 순례예약
-        - /api/v1/reservation
+        - /api/v1/reservations
         - POST
-	- start_date(시작일), end_date(끝나는일), person(인원), 
+	- start_date(시작일 ex)2015-10-30 00:00:00), end_date(끝나는일), person(인원 ex) 10), 
 	- room_inquiry(룸 문의), meal_inquiry(식사 문의), etc_inquiry(기타 문의)
 	- phone_number(핸드폰)
