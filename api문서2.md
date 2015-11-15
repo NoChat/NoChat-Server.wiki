@@ -58,6 +58,10 @@
 	- /api/v1/posts/:post_id
 	- GET
 	- post_id : 포스팅한 아이디
+
+- 포스팅 open 으로 전환
+   - /api/v1/posts/open
+   - ids : 아이디 리스트
 	
 ### 체크인
 - 특정 장소 체크인
