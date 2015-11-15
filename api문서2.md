@@ -29,7 +29,7 @@
 - 유저 체크인한 리스트
   - /api/v1/users/holy_lands
   - GET
-  - auth-token
+  - auth_token
 
 ### 포스팅 관련
 - 포스팅
