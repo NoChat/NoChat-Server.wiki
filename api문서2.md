@@ -31,6 +31,11 @@
   - GET
   - auth_token
 
+- 유저 24개 체크인 완료
+  - /api/v1/users/check
+  - POST 
+  - user 에 roation_count  
+
 ### 포스팅 관련
 - 포스팅
 	- id
