@@ -63,6 +63,11 @@
    - /api/v1/posts/open
    - ids : 아이디 리스트
 	
+- 포스팅 삭제
+   - /api/v1/posts
+   - DELETE
+   - id : 삭제할 아이디
+
 ### 체크인
 - 특정 장소 체크인
         - /api/v1/holy_lands/check
