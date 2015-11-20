@@ -73,6 +73,19 @@
    - DELETE
    - id : 삭제할 아이디
 
+- 포스팅 open 전체 
+   - /api/v1/posts/all
+   - GET
+   - count : 한번에 가져올 갯수 (20)
+   - page : 페이지 숫자 (1)
+  
+- 포스팅 검색
+   - /api/v1/posts/search
+   - GET
+   - text : 검색할 문자
+   - count : 한번에 가져올 갯수 (20)
+   - page : 페이지 숫자 (1)
+
 ### 체크인
 - 특정 장소 체크인
         - /api/v1/holy_lands/check
